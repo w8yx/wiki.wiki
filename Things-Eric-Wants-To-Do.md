@@ -8,6 +8,7 @@ This is a list of things I (Eric Swanson, WI3G) find interesting and want to try
 * Get a 20m/40m dipole up (WI3G)
     * Run from the elevator house to the mounting point of the current DXCC
     * Or maybe reuse the DXCC? Of course, this is predicated on the idea that it's being massively detuned by the copper flashing, not just that it sucks.
+    * Or build a good Off Center Fed Dipole for 40-10. 
 
 * Launch a weather balloon (WI3G)
     * This is a stretch, but would be awesome if we pulled it off. Would use APRS, maybe with a GSM backup, to track it, and put a camera and some basic sensors in the payload.
