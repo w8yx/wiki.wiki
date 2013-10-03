@@ -1,9 +1,6 @@
 Post club projects here.
 
 Project---Person in charge of project---Status
-
-***
-
      * Description
      * Notes
 
