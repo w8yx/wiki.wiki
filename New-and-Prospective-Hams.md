@@ -1,6 +1,6 @@
 # Licensing
 ## Practice materials
-* [Free PDF study gude] <- somebody make this a link
+* [Free PDF study gude](http://www.kb6nu.com/tech-manual/) - No nonsense study guide for all license classes. Available in PDF and E-reader formats!
 * [EHam Practice Exams](http://www.eham.net/exams/) - these will have the same structure and questions as the real test.
 * [Full Question Pools](http://www.arrl.org/question-pools) - these are the ONLY question that will be on the test.
 * [Direct Link to Technician Pool](http://www.ncvec.org/downloads/Revised%20Element%202.Pdf) - accurate as of Sept 18, 2013. They'll probably release a new Tech pool in the next year or two.
