@@ -1,10 +1,12 @@
 I (Andrew Krew ND8D) will update this monthly with our club schedule.
 
-Oct 2-Casual Meeting-Trip to the repeater site to investigate power situation. Tour of telecom equipment.
+All mettings are at 7:00PM in 911 OC unless otherwise stated.
 
-Oct 9-Official Meeting-Trip to the repeater site to impliment any needed changes to repeater power supply. Talk about other areas in radio (Public safety/broadcasting/weather) 
+Nov 6th
+Cool things with APRS. 
 
-Oct 16-Casual Meeting-Prepare to do some HF 
+Nov 13th
+Antennas!
 
-Oct 23-Official Meeting-How to go from 0 to Technician
-
+Nov 20th
+Going forward, what do you guys want to do in spring?
