@@ -10,3 +10,7 @@ Antennas!
 
 Nov 20th
 Going forward, what do you guys want to do in spring?
+
+Nov 27th
+NO MEETING, HAPPY THANKSGIVING!
+
