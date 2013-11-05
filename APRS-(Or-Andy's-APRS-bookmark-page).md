@@ -6,5 +6,6 @@
 # Tracking
 * http://aprs.fi
 
-# Duplexing into w8yx repeater
-http://www.aprs.org/txt/digiduplexing.pdf
+# Cincinnati Digipeater Ideas.
+* http://www.aprs.org/txt/digiduplexing.pdf 
+* Or skip the notch filtering and put a small digipeater in 911 OC, and use Calhoun as a reflector?
