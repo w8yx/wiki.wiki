@@ -8,8 +8,6 @@ Project---Person in charge of project---Status
 Repair Satellite Antenna---Eric Swanson(WI3G)---In process
 
      * Repair satellite antenna on Old Chemistry roof, make rotator computer controllable.
-     * Need new cross beam for antennas. 
+     * NEW boom purchased this January, need to schedule work day
 
-Archive and Organize Club Logs---Claire Kowel---Preliminary
 
-     * Notes etc.
