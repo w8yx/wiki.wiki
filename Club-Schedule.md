@@ -9,7 +9,7 @@ March 12th
 Antennas! 2 meter slim-jim night
 
 March 19th
-HF night?
+Spring break, no meeting
 
 March 26th
 Fox hunt planning session. 
