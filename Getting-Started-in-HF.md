@@ -4,6 +4,12 @@ So you want to do some HF, huh? Well, first, I suggest visiting the UC Amateur R
 
 ## Bands and Modes
 
+Check out the [band plan](http://www.arrl.org/files/file/Regulatory/Band%20Chart/Hambands_color.pdf). If you're only going to have one band, you'd probably want to pick between 20m and 40m. While interesting conversations can happen on all the bands, 20m and 40m are open at least part of the day almost every day. 20m is typically considered a daytime band, while 40m is typically considered a nighttime band.
+
+In general, you'll want to use USB (upper side band) on bands 20m and above (20m, 15m, 10m, ...) and LSB (lower side band) on bands 40m and below (40m, 80m, ...).
+
+Other modes include CW, Slow Scan TV, HF AM, PSK31, RTTY, WSPR, JT65, and many many more.
+
 ## Station
 
 So you've gotten some operating experience at UCARC and decided that you love HF? Now you probably want to build your own station.
