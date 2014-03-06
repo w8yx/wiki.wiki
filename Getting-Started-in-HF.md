@@ -22,15 +22,22 @@ An HF station has some or all of the following components:
 * Power Supply
 
 ### Transceiver
-This is the part of your station with which you will spend the most time. Prices can range from $300 and up. I'd suggest searching hamfests and the sites [QTH](http://swap.qth.com/) and [QRZ](http://forums.qrz.com/forumdisplay.php?3-Online-Swapmeet). The most important things to consider around a transceiver are:
-(TODO)
+This is the part of your station with which you will spend the most time. Prices can range from $300 and up. I'd suggest searching hamfests and the sites [QTH](http://swap.qth.com/) and [QRZ](http://forums.qrz.com/forumdisplay.php?3-Online-Swapmeet). The most important things to consider around a transceiver are: (in no particular order)
+* Output power
+* Covered bands
+* Modes of operation
+* Receive Filtering
+* Receiver coverage
+* Usability
+* Reliability (google the radio, often times there is a yahoo group centered around a particular model)
+
 
 ### Amplifier
 Your first station probably doesn't need one of these.
 
 ### Tuner
 Because your antenna(s) probably will not be perfectly resonant, you will need an antenna tuner to correct for this. There are two options:
-* Manual tuner: e.g. (TODO)
+* Manual tuner: e.g. MFJ 941e/949e/969, Johnson Matchbox etc...
 * Autotuner: e.g. LDG Z-100 Plus
 
 ### Antenna
