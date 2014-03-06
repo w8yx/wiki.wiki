@@ -1,3 +1,10 @@
+## 2014 March 4
+
+Discussed arrival of new antenna for next meeting
+
+Watched DXpedition documentary VK4ML
+
+
 ## 2014 February 26
 
 Approved for Andy to purchase satellite antenna (all to none)
