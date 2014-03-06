@@ -1,4 +1,4 @@
-=2014 February 26
+# 2014 February 26
 
 Approved for Andy to purchase satellite antenna (all to none)
 
