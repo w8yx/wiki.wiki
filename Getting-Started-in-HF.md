@@ -1,6 +1,6 @@
 ## Introduction
 
-So you want to do some HF, huh? Well, first, I suggest visiting the UC Amateur Radio Club and using the UCARC station. At time of writing, W8YX operates using a TenTec Omni VI with a 500W solid state amplifier and autotuner. This is all feeding a DXCC antenna radiating east-west on the roof of the Old Chemistry building.
+So you want to do some HF, huh? Well, first, I suggest visiting the UC Amateur Radio Club and using the UCARC station. At time of writing, W8YX operates using a TenTec Omni VI with a 500W solid state amplifier and autotuner. This is all feeding an Alpha Delta DX-CC fan-dipole antenna radiating east-west on the roof of the Old Chemistry building.
 
 ## Bands and Modes
 
