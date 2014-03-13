@@ -1,5 +1,9 @@
 ## 2014 March 4
 
+Constructed the new satellite antenna, presently in storage suspended from the ceiling.
+
+## 2014 March 4
+
 Discussed arrival of new antenna for next meeting
 
 Watched DXpedition documentary VK4ML
