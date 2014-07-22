@@ -11,7 +11,7 @@
 * Exams put on by ARRL accredited VE teams currently cost [$15](http://www.arrl.org/arrl-vec-exam-fees). Their schedule can be found [here](http://www.arrl.org/find-an-amateur-radio-license-exam-session).
 
 # Cheap handheld dual band radios
-* [Baofeng UV-5R (amazon)](http://www.amazon.com/dp/B007H4VT7A) - $31 on Sep 18, 2013
+* [PoFung UV-5R (amazon)](http://www.amazon.com/dp/B007H4VT7A) - $36 on Jul 21, 2014
 * [PoFung UV-B5 (amazon)](http://www.amazon.com/dp/B00BXVOKTW) - $34 on Jul 21, 2014
 
 These are both tremendous value radios. The UV-B5 is rumoured to have a better receiver, and obviously has a rotary encoder for tuning on the top. The UV-B6 is the same radio as the UV-B5, but with a flashlight instead of the rotary encoder.
