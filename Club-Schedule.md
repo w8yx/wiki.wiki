@@ -20,7 +20,8 @@ Fox hunt
 **October 1st**  
  Licensing
 
-**October 8th** (Maybe)  
+**October 8th**   
+(Maybe)
 
 **October 15th**  
  Nets
