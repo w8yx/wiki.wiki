@@ -22,10 +22,10 @@ Fox hunt
 
 * October 8th (Maybe)
 
-* October 15th
+* October 15th;
  Nets
 
-October 22nd
+* October 22nd
  HF
 
 * October 29th
