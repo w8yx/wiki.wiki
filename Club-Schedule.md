@@ -3,36 +3,36 @@ I (Andrew Krew ND8D) will update this monthly with our club schedule.
 All mettings are at 7:00PM in 911 OC unless otherwise stated.
 
 * August 27th
-Intro Meeting
+ Intro Meeting
 
 * September 3rd
-RTLSDR
+ RTLSDR
 
 * September 10th
-Amateur radio communciations (how we talk)
+ Amateur radio communciations (how we talk)
 
 * September 17th
-Fox hunt intro and prep
+ Fox hunt intro and prep
 
 * September 24th
 Fox hunt
 
 * October 1st
-Licensing
+ Licensing
 
 * October 8th (Maybe)
 
 * October 15th
-Nets
+ Nets
 
 October 22nd
-HF
+ HF
 
 * October 29th
-Antennas 
+ Antennas 
 
 * November 5th
-Digital Modes
+ Digital Modes
 
 * November 12th
 
