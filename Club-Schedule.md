@@ -2,23 +2,45 @@ I (Andrew Krew ND8D) will update this monthly with our club schedule.
 
 All mettings are at 7:00PM in 911 OC unless otherwise stated.
 
-March 5th
-HF night
+August 27th
+Intro Meeting
 
-March 12th
-Antennas! 2 meter slim-jim night
+September 3rd
+RTLSDR
 
-March 19th
-Spring break, no meeting
+September 10th
+Amateur radio communciations (how we talk)
 
-March 26th
-Fox hunt planning session. 
+September 17th
+Fox hunt intro and prep
 
-April 2nd
-Complete installation of the new satellite antenna.
+September 24th
+Fox hunt
 
-April 9th
-Fox Hunt shall commence.
+October 1st
+Licensing
 
-April 16th
-Final Party: Details to be determined.
+October 8th (Maybe)
+
+October 15th
+Nets
+
+October 22nd
+HF
+
+October 29th
+Antennas 
+
+November 5th
+Digital Modes
+
+November 12th
+
+November 19th
+
+November 26th
+
+December 3rd (End of semester gathering)
+
+
+
