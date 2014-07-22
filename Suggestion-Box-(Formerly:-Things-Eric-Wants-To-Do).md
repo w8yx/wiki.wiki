@@ -26,7 +26,7 @@ This is a list of things I (Eric Swanson, WI3G) find interesting and want to try
 * Get an APRS digipeater up and running on Calhoun (WI3G)
     * Fairly low priority for me, but would be nifty.
 
-*Balloon Project
+* Balloon Project
 
      * Links
         http://www.amazon.com/Professional-Quality-Diameter-Balloon-300Grams/dp/B004I45LX0/ref=sr_1_2?ie=UTF8&qid=1388498734&sr=8-2&keywords=weather+balloon
