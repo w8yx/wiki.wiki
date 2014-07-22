@@ -2,7 +2,7 @@ I (Andrew Krew ND8D) will update this monthly with our club schedule.
 
 All mettings are at 7:00PM in 911 OC unless otherwise stated.
 
-**August 27th**
+**August 27th**  
  Intro Meeting
 
 **September 3rd**  
