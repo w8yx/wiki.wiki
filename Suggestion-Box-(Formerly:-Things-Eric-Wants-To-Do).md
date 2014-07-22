@@ -1,4 +1,4 @@
-This is a list of things I (Eric Swanson, WI3G) find interesting and want to try to accomplish over this next year. I'm mostly looking for people who share these interests, as I don't particularly like working alone. Feel free to add to this list or chop it up. Maybe put your name or call next to your idea, or by one of mine if you're interested?
+This is a list of things we find interesting and want to try to accomplish over this next year. We are mostly looking for people who share these interests, as we don't particularly like working alone! Feel free to add to this list or chop it up. Maybe put your name or call next to your idea, or by one of the existing ones if you're interested?
 
 * Fix the Sat antenna! (WI3G)
     * Repair / rebuilt the VHF Yagi
