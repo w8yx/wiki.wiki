@@ -6,10 +6,10 @@ All mettings are at 7:00PM in 911 OC unless otherwise stated.
  Intro Meeting
 
 **September 3rd**  
- RTLSDR
+ Listening, Scanning, and RTLSDR
 
 **September 10th**  
- Amateur radio communciations (how we talk)
+ Amateur radio communications (how we talk)
 
 **September 17th**  
  Fox hunt intro and prep
