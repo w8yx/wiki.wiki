@@ -12,7 +12,7 @@
 
 # Cheap handheld dual band radios
 * [Baofeng UV-5R (amazon)](http://www.amazon.com/dp/B007H4VT7A) - $31 on Sep 18, 2013
-* [Baofeng UV-B5 (amazon)](http://www.amazon.com/dp/B00BXVOKTW) - $39 on Oct 17, 2013
+* [PoFung UV-B5 (amazon)](http://www.amazon.com/dp/B00BXVOKTW) - $34 on Jul 21, 2014
 
 These are both tremendous value radios. The UV-B5 is rumoured to have a better receiver, and obviously has a rotary encoder for tuning on the top. The UV-B6 is the same radio as the UV-B5, but with a flashlight instead of the rotary encoder.
 
