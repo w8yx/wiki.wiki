@@ -1,3 +1,7 @@
+# About
+* http://www.aprs.org/
+* http://aprs.fi
+
 # Manufacturers
 * http://www.byonics.com/
 * http://tnc-x.com/
