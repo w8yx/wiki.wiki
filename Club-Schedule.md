@@ -2,47 +2,26 @@ I (Andrew Krew ND8D) will update this monthly with our club schedule.
 
 All mettings are at 7:00PM in 911 OC unless otherwise stated.
 
-**August 27th**  
- Intro Meeting
 
-**September 3rd**  
- Listening, Scanning, and RTLSDR
-
-**September 10th**  
- Amateur radio communications (how we talk)
-
-**September 17th**  
- Fox hunt intro and prep
-
-**September 24th**  
-Fox hunt
-
-**October 1st**  
- Licensing
-
-**October 8th**   
-(Maybe)
-
-**October 15th**  
- Nets
-
-**October 22nd**  
- HF
-
-**October 29th**  
- Antennas 
-
-**November 5th**  
- Digital Modes
-
-**November 12th**  
-
-**November 19th**  
-
-**November 26th**  
-
-**December 3rd**   
-(End of semester gathering)  
-
+5.	10/13/14
+a.	Location: 911 Old Chemistry
+b.	Time: 7:00 PM 
+c.	Subject: Global Communications
+i.	Talk about HF and propagations (10 minutes)
+ii.	HF demo (10 min)
+iii.	Split into groups? Get people on the air!
+6.	10/20/14
+a.	Location: 911 Old Chemistry
+b.	Time: 7:00 PM 
+c.	Subject: Fox Hunt
+i.	Talk briefly about hidden transmitter hunting(20 minutes)
+ii.	Split into groups, hide fox (10 minutes)
+iii.	Fox hunt!
+7.	10/27/14
+a.	Location: 911 Old Chemistry
+b.	Time: 7:00 PM 
+c.	Subject: Licensing talk
+i.	Show the resources to get licensed(30 min)
+ii.	Open Q&A
 
 
