@@ -7,7 +7,7 @@
 * [Direct Link to Technician Pool](http://www.ncvec.org/downloads/Revised%20Element%202.Pdf) - accurate as of Sept 18, 2013. They'll probably release a new Tech pool in the next year or two.
 
 ## Testing locations
-* Free exams are offered every month in Milford approximately 40 minutes from campus (insert link to schedule). There has been some discussion of a monthly or bimonthly carpool.
+* Free exams are offered on the second Thursday of every month by the Milford Amateur Radio Club in Milford approximately 40 minutes from campus [milford testing page](http://www.w8mrc.com/club/ve-testing/). There has been some discussion of a monthly or bimonthly carpool.
 * Exams put on by ARRL accredited VE teams currently cost [$15](http://www.arrl.org/arrl-vec-exam-fees). Their schedule can be found [here](http://www.arrl.org/find-an-amateur-radio-license-exam-session).
 
 # Cheap handheld dual band radios
