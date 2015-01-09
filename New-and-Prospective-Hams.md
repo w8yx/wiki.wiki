@@ -5,7 +5,7 @@
 * [EHam Practice Exams](http://www.eham.net/exams/) - these will have the same structure and questions as the real test.
 * [HamExam practice exams](http://hamexam.org/) same as above. 
 * [Full Question Pools](http://www.arrl.org/question-pools) - these are the ONLY question that will be on the test.
-* [Direct Link to Technician Pool](http://www.ncvec.org/downloads/Revised%20Element%202.Pdf) - accurate as of Sept 18, 2013. They'll probably release a new Tech pool in the next year or two.
+* [Direct Link to Technician Pool](http://ncvec.org/downloads/2014-2018%20Tech%20Pool.pdf) - Valid for 2014 - 2018
 
 ## Testing locations
 * Free exams are offered on the second Thursday of every month by the Milford Amateur Radio Club in Milford approximately 40 minutes from campus [milford testing page](http://www.w8mrc.com/club/ve-testing/). There has been some discussion of a monthly or bimonthly carpool.
