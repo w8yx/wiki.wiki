@@ -2,7 +2,7 @@ This is a list of things we find interesting and want to try to accomplish over 
 
 * Fix the Sat antenna! (ND8D)
     * Repair / rebuilt the VHF Yagi (Done, ND8D)
-    * Replace the boom,  preferably some way that the elevation rotor won't just destroy again (Need to find suitable attachment from elevation rotater to boom)
+    * Replace the boom,  preferably some way that the elevation rotor won't just destroy again (done, ND8D)
     * Optional (but awesome): build an Arduino bridge to the motor controller in the shack to allow computer control of the rotors, and implement some software to use gpredict or other tracking FOSS to drive it.
 
 * Get a 20m/40m dipole up (ND8D)
